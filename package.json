@@ -1,0 +1,27 @@
+{
+  "name": "jsa-mobile-backend",
+  "version": "1.0.0",
+  "description": "Rane HSE JSA & Permit to Work - mobile API (shares the web portal's PostgreSQL database)",
+  "main": "src/server.js",
+  "private": true,
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test --test-concurrency=1 test/*.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "ldapts": "^9.3.6",
+    "multer": "^2.5.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  }
+}
